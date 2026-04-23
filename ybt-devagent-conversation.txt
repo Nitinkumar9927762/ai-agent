@@ -1,0 +1,22 @@
+[USER]
+Build a complete REST API endpoint for fetching products with pagination, filtering and search
+
+---
+
+[USER]
+Help me build a responsive product card component for YBT Digital with hover effects
+
+---
+
+[USER]
+Build a complete REST API endpoint for fetching products with pagination, filtering and search
+
+---
+
+[USER]
+Set up CI/CD pipeline with GitHub Actions for YBT Digital
+
+---
+
+[USER]
+Add email notification system with PHPMailer for order confirmations
